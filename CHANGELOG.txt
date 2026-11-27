@@ -1,0 +1,14 @@
+AssemblyOS v1.1 - Polished Edition
+
+UI: custom navy/teal/light palette, clear card labels and hover feedback,
+consistent title bars and buttons, improved contrast on status displays.
+About: submission details exactly as supplied.
+Calculator: DEL on header and keyboard; edit completed results; overflow
+warning retains valid digits and does not block subsequent operations.
+Notepad: Delete key support; clearer toolbar and status.
+Paint: connected mouse samples, clipped brush, stroke reset on exit.
+Clock: readable date and localized app refresh.
+Graphics: rectangle guards and bounds clipping; app-only redraws.
+Retained: all nine apps, INT 80h services, INT 20h safe exit.
+Validation: independent 8086 assembly and static/model tests.
+Native NASM / DOSBox runtime tests are still required.

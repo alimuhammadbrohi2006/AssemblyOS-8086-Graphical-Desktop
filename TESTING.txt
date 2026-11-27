@@ -1,0 +1,28 @@
+AssemblyOS v1.1 - manual acceptance tests (run in DOSBox)
+[ ] Build with NASM, open ASMOS.COM, confirm v1.1 header and nine tiles.
+[ ] Move mouse between tiles; highlight follows pointer without trails.
+[ ] Open About; verify both names, roll numbers and instructor.
+[ ] Click each tile; X and ESC return to desktop; Start menu and Exit work.
+[ ] System Info: signature PASS, 5+3 = 8 PASS.
+[ ] Calculator: C, 1234, Backspace -> 123, DEL -> 12, 5 -> 125.
+[ ] C, 12+8=20; 25-9=16; 7*8=56; 17/5=3.
+[ ] C, 65535+1 -> range error; 256*256 -> range error.
+[ ] C, 9/0 -> divide-by-zero error; 3-5 -> range error.
+[ ] C, 65536 -> input warning retaining 6553; DEL dismisses warning and removes 3 -> 655;
+    type 35 -> 65535. Press C before new independent tests.
+[ ] C, 12+34, Backspace, 5, = -> 47 (12+35).
+[ ] Notepad: type HELLO, Enter, WORLD, Backspace, D, SAVE.
+    CLEAR, OPEN; verify HELLO and WORLD return, including newline.
+[ ] File Manager: NOTE.TXT shown with correct byte count; OPEN NOTE works.
+[ ] Paint: draw quickly in several colors; connected strokes should have no
+    gaps between sampled points. Release, start a separate stroke, erase,
+    close and reopen (canvas retained),
+    then CLEAR. Test all canvas edges and ensure the toolbar stays intact.
+[ ] CPU Lab: reset -> 5+3=8, all listed flags zero. DEMO -> 0, CF=1, ZF=1,
+    SF=0, OF=0. Verify memory offsets and operand increment buttons.
+[ ] Clock: time updates at least once every second; date is readable and correct.
+[ ] Game: 1,4,2,5,3 -> X wins; occupied cells rejected; R resets.
+[ ] Game draw: 1,2,3,5,4,6,8,7,9 -> Draw (no three in a row).
+[ ] Exit to DOS with ESC on desktop. Relaunch and verify INT 80h tests.
+Record any error message or failing action and screenshot; do not mark an
+untested feature as passed. NOTE.TXT will remain on disk after exit.
