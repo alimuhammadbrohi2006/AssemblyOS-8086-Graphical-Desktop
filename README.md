@@ -17,7 +17,7 @@ A 16-bit graphical desktop environment developed in 8086-compatible Assembly Lan
 
 ## Desktop preview
 
-![AssemblyOS desktop](Screenshots/01_Desktop.png)
+![AssemblyOS desktop](Screenshots/Desktop.png)
 
 ## Applications
 
